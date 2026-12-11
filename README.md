@@ -57,3 +57,4 @@
 
    ```routeros
    /import file-name=setup-awg-easy.rsc
+Контакты: staff.rf@ya.ru
